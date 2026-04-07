@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:pisosecheverria.com.ar)",
+      "WebFetch(domain:unsplash.com)",
+      "WebFetch(domain:www.pexels.com)",
+      "WebSearch",
+      "Bash(msedge --headless --disable-gpu --print-to-pdf=\"C:/Claude/Pisos_Echeverria/Auditoria-Digital-PisosEcheverria.pdf\" --no-margins \"C:/Claude/auditoria-pisosecheverria.html\")",
+      "Bash(\"/c/Program Files/Google/Chrome/Application/chrome.exe\" --headless --disable-gpu --print-to-pdf=\"C:/Claude/Pisos_Echeverria/Auditoria-Digital-PisosEcheverria.pdf\" --no-pdf-header-footer \"file:///C:/Claude/auditoria-pisosecheverria.html\")"
+    ]
+  }
+}
